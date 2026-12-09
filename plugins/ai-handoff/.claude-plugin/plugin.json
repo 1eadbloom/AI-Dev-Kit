@@ -1,0 +1,11 @@
+{
+  "name": "ai-handoff",
+  "version": "1.0.0",
+  "description": "AI 協作開發工作流：狀態檔接力（STATE/TODO/DECISIONS）、三段式人類交接摘要、白話解釋與除錯分流",
+  "author": {
+    "name": "1eadbloom",
+    "url": "https://github.com/1eadbloom"
+  },
+  "homepage": "https://github.com/1eadbloom/ai-dev-kit",
+  "repository": "https://github.com/1eadbloom/ai-dev-kit"
+}

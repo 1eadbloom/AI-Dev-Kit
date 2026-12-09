@@ -1,0 +1,17 @@
+{
+  "name": "ai-dev-kit",
+  "owner": {
+    "name": "1eadbloom",
+    "url": "https://github.com/1eadbloom"
+  },
+  "plugins": [
+    {
+      "name": "ai-handoff",
+      "source": "./plugins/ai-handoff",
+      "description": "記憶外置化 + 輸出契約 + 小顆粒工作節奏：STATE/TODO/DECISIONS 接力與三段式交接摘要"
+    }
+  ],
+  "metadata": {
+    "description": "跨專案 AI 協作工作流：狀態檔接力、三段式交接摘要、白話解釋與除錯分流"
+  }
+}
