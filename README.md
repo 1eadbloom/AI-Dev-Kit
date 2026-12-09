@@ -28,9 +28,9 @@ docs/ai/DECISIONS.md
 
 ## 本機 Claude Code（推薦用 plugin）
 
-把這個資料夾推到 GitHub（例如 `1eadbloom/ai-dev-kit`），之後在任何專案的 Claude Code 裡執行：
+把這個資料夾推到 GitHub（例如 `1eadbloom/AI-Dev-Kit`），之後在任何專案的 Claude Code 裡執行：
 ```
-/plugin marketplace add 1eadbloom/ai-dev-kit
+/plugin marketplace add 1eadbloom/AI-Dev-Kit
 /plugin install ai-handoff@ai-dev-kit
 ```
 在還沒推到 GitHub 之前，也可以用本機路徑：`/plugin marketplace add /path/to/ai-dev-kit`。
@@ -56,7 +56,7 @@ cd /path/to/old-project && git add CLAUDE.md docs/ai .claude/skills && git commi
 
 如果要讓雲端也自動拿到最新版，也可以把 kit 公開，在雲端環境的 setup script 加上：
 ```bash
-git clone --depth 1 https://github.com/1eadbloom/ai-dev-kit /tmp/ai-dev-kit && /tmp/ai-dev-kit/install.sh user
+git clone --depth 1 https://github.com/1eadbloom/AI-Dev-Kit /tmp/ai-dev-kit && /tmp/ai-dev-kit/install.sh user
 ```
 這樣這個環境裡的每個 session 都會裝好最新版 skills。私有 repo 在 setup script 裡無法 clone。
 
