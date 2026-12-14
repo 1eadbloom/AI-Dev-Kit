@@ -22,9 +22,20 @@
 CLAUDE.md                 ← 加一段 import 區塊（契約 + STATE 每次自動載入）
 docs/ai/AI_CONTRACT.md    ← 輸出格式契約，所有專案共用同一份規範
 docs/ai/STATE.md          ← ≤60 行快照
-docs/ai/TODO.md
+docs/ai/TODO.md           ← 只放進行中的待辦，每項附「目標」與「檔案」
+docs/ai/TODO_ARCHIVE.md   ← 所有已完成項目，只追加不刪除；不會自動載入
 docs/ai/DECISIONS.md
 ```
+
+### 自動提示相關待辦（plugin 安裝才有）
+AI 每次修改檔案後，hook 會比對 `TODO.md` 中各項的 `檔案：` 欄位。若有相符的未完成項目，就提示 AI，同一項在一個對話中只提示一次。
+```
+- [ ] 修正登入逾時 ｜ 目標：30 分鐘後自動登出 ｜ 檔案：src/auth/, src/api/login.ts
+```
+改到 `src/auth/` 底下任何檔案，或改到 `src/api/login.ts`，AI 就會收到這一項的提示。
+
+### 工作中途才導入
+在對話中途執行 `ai-init`，它會從目前這段對話萃取已完成、待辦、決策與踩坑，寫進對應檔案。已經關閉的舊對話讀不到。
 
 ## 本機 Claude Code（推薦用 plugin）
 

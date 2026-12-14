@@ -9,7 +9,7 @@ TPL="$HERE/../templates"
 SKILLS_SRC="$(cd "$HERE/../.." && pwd)"   # .../skills
 
 mkdir -p "$PROJ/docs/ai"
-for f in AI_CONTRACT.md STATE.md TODO.md DECISIONS.md; do
+for f in AI_CONTRACT.md STATE.md TODO.md TODO_ARCHIVE.md DECISIONS.md; do
   if [ -e "$PROJ/docs/ai/$f" ]; then echo "略過（已存在）: docs/ai/$f"
   else cp "$TPL/$f" "$PROJ/docs/ai/$f"; echo "建立: docs/ai/$f"; fi
 done
@@ -27,7 +27,7 @@ else
 ## 目前專案狀態（自動載入，≤60 行）
 @docs/ai/STATE.md
 
-待辦見 `docs/ai/TODO.md`，決策與踩坑見 `docs/ai/DECISIONS.md`（需要時才讀）。
+待辦見 `docs/ai/TODO.md`，已完成歷史見 `docs/ai/TODO_ARCHIVE.md`，決策與踩坑見 `docs/ai/DECISIONS.md`（都是需要時才讀）。
 <!-- ai-handoff:end -->
 BLOCK
   echo "更新: CLAUDE.md（加入 import 區塊）"
